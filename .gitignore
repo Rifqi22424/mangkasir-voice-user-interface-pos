@@ -1,0 +1,40 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Android signing keystores
+android/app/*.jks
+android/app/*.keystore
+
+# Dependencies
+node_modules/
+
+# Build outputs
+android/app/build/
+ios/build/
+ios/Pods/
+*.ipa
+*.apk
+*.aab
+
+# Metro
+.metro-health-check*
+
+# Expo
+.expo/
+
+# CocoaPods
+ios/Pods/
+
+# Xcode
+ios/*.xcworkspace
+ios/DerivedData/
+ios/*.xcuserstate
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/

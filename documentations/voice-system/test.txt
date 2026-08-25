@@ -1,0 +1,353 @@
+You will revise my thesis based on the latest implementation of the system.
+
+## IMPORTANT CONTEXT
+
+The original thesis was written based on a **mobile (phone) interface**.
+
+However, during implementation, the actual system was developed using a **tablet interface in Eager Mode**. Because of this change, many parts of the thesis are no longer consistent with the implemented system.
+
+Your objective is to revise the thesis so that it accurately represents the final implementation.
+
+The final implementation follows the documentation in:
+
+`tablet_eager_mode_modification.md`
+
+Use this document as the primary source of truth whenever there is a conflict with the existing thesis.
+
+---
+
+## External References
+
+You may consult external sources when necessary to improve the thesis.
+
+Priority sources include:
+- `tablet_eager_mode_modification.md`
+- `bit-tech-final-rifqi-REVISED.docx`
+- Somantri's Google Scholar profile:
+  https://scholar.google.com/citations?user=-_MCUG8AAAAJ&hl=en
+- Nugraha's Google Scholar profile:
+  https://scholar.google.com/citations?user=LxgIebEAAAAJ&hl=id
+
+When using external references:
+- Cite only sources that are academically relevant.
+- Do not fabricate citations or bibliographic metadata.
+- If multiple publications are available, choose the most relevant and recent ones where appropriate.
+
+---
+
+# General Principles
+
+- Preserve all citations.
+- Do not remove references unless absolutely necessary.
+- Rewrite explanations instead of simply deleting content.
+- Maintain formal Indonesian academic writing.
+- Use Bahasa Indonesia as the primary language.
+- Any English terminology should be written in *italic*.
+- Keep chapter numbering, figure numbering, table numbering, equations, and references consistent after modifications.
+- Ensure all cross-references remain valid.
+
+---
+
+# Scope of Revision
+
+Because the implementation changed from **Mobile View** to **Tablet View**, revise every affected section, including but not limited to:
+
+- Background
+- Literature Review
+- System Design
+- UML
+- User Interface Design
+- Implementation
+- Testing
+- Discussion
+- Conclusion
+
+The thesis should consistently describe the Tablet + Eager Mode implementation.
+
+---
+
+# Specific Revisions
+
+## 1. Background
+
+Revise the background so it reflects that:
+
+- the original design targeted a mobile interface,
+- the final implementation uses a tablet interface,
+- this architectural change affected:
+  - system workflow,
+  - implementation,
+  - testing,
+  - experimental results,
+  - discussion,
+  - research findings.
+
+The background should naturally lead readers toward the final implementation.
+
+---
+
+## 2. Example Correction
+
+Replace every example:
+
+"Kopi Sucu"
+
+with
+
+"Bakso" → "Baso"
+
+This example better demonstrates Levenshtein Distance.
+
+---
+
+## 3. Scope of VUI
+
+Revise all explanations.
+
+The VUI implementation now covers:
+
+- Main Stage
+- Post Payment
+
+Do NOT describe the implementation as only handling Cart and Payment.
+
+---
+
+## 4. Literature
+
+Strengthen the literature review by incorporating relevant publications from the following authors:
+
+- Somantri
+  Google Scholar: https://scholar.google.com/citations?user=-_MCUG8AAAAJ&hl=en
+
+- Nugraha
+  Google Scholar: https://scholar.google.com/citations?user=LxgIebEAAAAJ&hl=id
+
+Requirements:
+
+- Review their publications and identify papers that are relevant to this research.
+- Only cite papers that are directly related to the thesis topics, such as:
+  - Voice User Interface (VUI)
+  - Speech-to-Text
+  - Natural Language Processing
+  - Human-Computer Interaction
+  - Mobile Applications
+  - Point of Sale Systems
+  - Software Engineering
+  - Artificial Intelligence
+- Integrate the selected papers naturally into the literature review and related discussions.
+- Do not force citations if a publication is unrelated to the surrounding topic.
+- When introducing a citation, briefly explain its contribution and how it relates to this research.
+- Preserve the existing citation style used throughout the thesis.
+- Add all newly cited papers to the bibliography with complete and consistent bibliographic information.
+
+---
+
+## 5. English Formatting
+
+Every English word or phrase should be written in *italic*.
+
+Examples:
+
+- *Voice User Interface*
+- *Speech-to-Text*
+- *Intent*
+- *Module*
+
+---
+
+## 6. Mathematical Equations
+
+Replace image-based equations with proper equation formatting.
+
+This is especially important for:
+
+### 2.2.5 Levenshtein Distance
+
+Replace the image with the mathematical recurrence formula.
+
+If there are duplicated equations elsewhere (especially in 3.2.5), remove them and reference the equation already introduced in Section 2.2.5.
+
+---
+
+## 7. Module Terminology
+
+The system architecture is now:
+
+Main
+
+↓
+
+Post Payment
+
+Do NOT describe the system as Cart + Payment.
+
+Update terminology consistently throughout the thesis.
+
+---
+
+## 8. Figures and Diagrams
+
+Whenever creating or improving:
+
+- flowcharts
+- architecture diagrams
+- use case diagrams
+- activity diagrams
+- graphs
+
+First generate them as HTML Canvas (or HTML/SVG), then convert them into images suitable for insertion into Microsoft Word.
+
+Keep every figure compact, readable, and publication-quality.
+
+---
+
+## 9. Voice Dataset
+
+Update the voice dataset size.
+
+The final dataset contains:
+
+100 voice samples.
+
+Update all relevant tables and explanations accordingly.
+
+---
+
+## 10. Use Case Diagram
+
+Revise the VUI Use Case.
+
+Remove:
+
+- Login Account
+- Manage Transaction History
+
+The thesis only focuses on transaction activities.
+
+---
+
+## 11. Activity Diagrams
+
+Remove the old activity diagrams.
+
+Create two new activity diagrams based on the Tablet implementation.
+
+They should describe:
+
+1. Main Stage
+
+2. Post Payment
+
+Ensure they match the current system workflow.
+
+---
+
+## 12. User Interface Design
+
+Replace the old mobile interface design.
+
+Create simple wireframes for:
+
+- Main Stage
+- Post Payment
+
+These should represent the tablet interface.
+
+Simple academic wireframes are sufficient.
+
+---
+
+## 13. Testing
+
+Update the testing methodology.
+
+Voice mode activation should now be tested using voice commands:
+
+Activation:
+"Mangkasir"
+
+Deactivation:
+"Matikan"
+
+Do not describe microphone activation through manual interaction.
+
+---
+
+## 14. Remove Schedule
+
+Delete the implementation schedule or execution timeline section ("Waktu Pelaksanaan") if it exists.
+
+---
+
+## 15. Discussion
+
+Rewrite the discussion so it matches the implementation described in:
+
+`tablet_eager_mode_modification.md`
+
+Do not discuss outdated Mobile View behavior.
+
+---
+
+## 16. Test Cases and Results
+
+Replace the existing test cases and testing results.
+
+Use the results from:
+
+`bit-tech-final-rifqi-REVISED.docx`
+
+These should become the authoritative testing results.
+
+---
+
+## 17. Conclusion
+
+Rewrite the conclusion so that it:
+
+- summarizes the research using actual experimental data,
+- explains whether the objectives were achieved,
+- reflects the final implementation,
+- includes recommendations for future work.
+
+Model the writing style after the journal version.
+
+---
+
+## 18. References
+
+Reorganize the bibliography.
+
+Ensure:
+
+- consistent formatting,
+- correct ordering,
+- no duplicates,
+- complete metadata where available.
+
+---
+
+# Formatting Requirements
+
+Ensure:
+
+- Roman numeral pages and chapter title pages use page numbers centered at the bottom.
+- All other pages use page numbers at the top-right.
+- Do not place page numbers on the cover page.
+- Maintain consistent formatting throughout the thesis.
+
+---
+
+# Final Response
+
+After completing the revision, provide a checklist containing:
+
+1. Sections modified.
+2. Figures that still need to be replaced with final versions.
+3. New figures that should be added.
+4. Tables that were modified.
+5. Equations that were converted into proper mathematical format.
+6. Any assumptions made because information was unavailable.
+
+Do not leave placeholders without mentioning them in the final checklist.

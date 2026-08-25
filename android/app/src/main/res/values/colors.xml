@@ -1,0 +1,5 @@
+<resources>
+    <color name="bootsplash_background">#0f69f0</color>
+    <color name="app_tertiary">#F5F9FE</color>
+    <color name="app_light">#FFFFFF</color>
+</resources>
